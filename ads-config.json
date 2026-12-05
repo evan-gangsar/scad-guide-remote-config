@@ -1,0 +1,45 @@
+
+{
+  "schema_version": 1,
+  "config_version": 1,
+  "ads_enabled": true,
+  "ad_mode": "test",
+  "admob": {
+    "platform": "android",
+    "test": {
+      "banner": "ca-app-pub-3940256099942544/9214589741",
+      "native": "ca-app-pub-3940256099942544/2247696110",
+      "interstitial": "ca-app-pub-3940256099942544/1033173712",
+      "app_open": "ca-app-pub-3940256099942544/9257395921"
+    },
+    "production": {
+      "banner": "",
+      "native": "",
+      "interstitial": "",
+      "app_open": ""
+    }
+  },
+  "banner": {
+    "enabled": true,
+    "placement": "home_top",
+    "adaptive": true
+  },
+  "native": {
+    "enabled": true,
+    "placement": "learning_and_projects",
+    "min_content_cards_between_ads": 6
+  },
+  "interstitial": {
+    "enabled": true,
+    "preload": true,
+    "min_interval_seconds": 180,
+    "min_completed_sessions_between_ads": 2
+  },
+  "app_open": {
+    "enabled": true,
+    "skip_first_launch": true,
+    "min_background_seconds": 120,
+    "min_interval_seconds": 900,
+    "max_ad_age_hours": 4
+  }
+}
