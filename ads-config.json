@@ -13,10 +13,10 @@
       "app_open": "ca-app-pub-3940256099942544/9257395921"
     },
     "production": {
-      "banner": "",
-      "native": "",
-      "interstitial": "",
-      "app_open": ""
+      "banner": "ca-app-pub-3380498514301154/7365129206",
+      "native": "ca-app-pub-3380498514301154/3425884196",
+      "interstitial": "ca-app-pub-3380498514301154/8434668293",
+      "app_open": "ca-app-pub-3380498514301154/5808504956"
     }
   },
   "banner": {
